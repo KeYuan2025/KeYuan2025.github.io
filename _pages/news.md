@@ -7,7 +7,9 @@ description: "Research updates, publications, awards, and student milestones fro
 # Quote dates as "YYYY-MM" or "YYYY-MM-DD". The text and url fields are optional.
 announcements:
   - date: "2025-08"
-    title: "iSHM Lab established at Mississippi State University!"
+    title: "iSHM Lab established as part of IDEELab at Mississippi State University!"
+  - date: "2025-08"
+    title: "Dr. Ke Yuan joins Mississippi State University as an assistant professor of mechanical engineering"
 ---
 
 <div id="main" class="lab-home">
