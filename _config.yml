@@ -24,7 +24,7 @@ repository               : "academicpages/academicpages.github.io"
 author:
   # Biographic information
   avatar           : "KeYuan-profile-2.jpg"
-  name             : "Ke Yuan, Ph. D."
+  name             : "Ke Yuan, Ph.D."
   pronouns         : # example: "she/her"  
   bio              : "Assistant Professor<br>Mechanical Engineering<br>Bagley College of Engineering<br>Mississippi State University"
   location         : "Starkville, MS, USA"
@@ -127,7 +127,7 @@ staticman:
       options:
         format           : "iso8601" # "iso8601" (default), "timestamp-seconds", "timestamp-milliseconds"
 atom_feed:
-  hide                   : false     # change to true to hide the RSS feed in the footer
+  hide                   : true      # Hide the sample blog feed in the footer.
   path                   : # blank (default) uses feed.xml
 
 
