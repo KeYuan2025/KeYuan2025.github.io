@@ -61,9 +61,24 @@
   white-space: nowrap;
 
   &--lg {
-    padding-right: 2em;
     font-weight: 700;
   }
+}
+
+.greedy-nav .masthead__logo {
+  display: flex;
+  align-items: center;
+  width: 9.75rem;
+  height: 2.5rem;
+  padding: 0;
+
+  img {
+    width: 100%;
+  }
+}
+
+html[data-theme="dark"] .masthead__logo img {
+  filter: brightness(0) invert(1);
 }
 
 .masthead__menu-item.selected a {
