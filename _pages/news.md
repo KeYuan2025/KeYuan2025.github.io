@@ -6,6 +6,8 @@ author_profile: true
 description: "Research updates, publications, awards, and student milestones from the iSHM Lab at Mississippi State University."
 # Quote dates as "YYYY-MM" or "YYYY-MM-DD". The text and url fields are optional.
 announcements:
+  - date: "2026-10"
+    title: "Dr. Ke Yuan invited to serve on a USDA review panel"
   - date: "2025-08"
     title: "iSHM Lab established as part of IDEELab at Mississippi State University!"
   - date: "2025-08"
