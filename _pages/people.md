@@ -105,7 +105,7 @@ author_profile: true
 <p>
   Undergraduate Student in Mechanical Engineering<br>
   Mississippi State University<br>
-  Joined the iSHM Lab: Spring 2026
+  Joined the iSHM Lab: April 2026
 </p>
 
   </div>
