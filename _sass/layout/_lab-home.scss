@@ -49,7 +49,7 @@
     grid-template-columns: 1.8fr 1fr;
     gap: 1rem;
 
-    p {
+    p:first-child {
       margin: 0 0 0.85em;
       color: var(--lab-accent);
       font-size: 0.74rem;
@@ -66,6 +66,14 @@
       color: var(--lab-ink);
     }
 
+    .lab-tagline {
+      margin: 0.85rem 0 0;
+      color: var(--lab-accent);
+      font-weight: 600;
+      font-size: 0.94rem;
+      line-height: 1.5;
+    }
+
     img { width: 100%; height: auto; }
   }
 
@@ -73,6 +81,8 @@
     max-width: 76ch;
     margin: 1.1rem 0 1rem;
     line-height: 1.6;
+    p { margin: 0; }
+    p + p { margin-top: 0.85em; }
   }
 
   .lab-links {

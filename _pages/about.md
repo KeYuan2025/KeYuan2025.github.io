@@ -2,7 +2,7 @@
 layout: default
 permalink: /
 title: "Intelligent Structural Health Monitoring Lab"
-description: "Ke Yuan’s iSHM Lab at Mississippi State University studies robotic laser vibrometry, structural dynamics, and vibration-based damage detection."
+description: "Dr. Ke Yuan’s iSHM Lab at Mississippi State University advances vibration measurement, structural dynamics, and intelligent diagnostics."
 author_profile: true
 ---
 
@@ -13,11 +13,22 @@ author_profile: true
       <div>
         <p>Mississippi State University</p>
         <h1>{{ page.title }}</h1>
+        <p class="lab-tagline">
+          Advancing Vibration Measurement.<br>
+          Understanding Structural Dynamics.<br>
+          Enabling Intelligent Diagnostics.
+        </p>
       </div>
       <img src="{{ '/images/plate-mode.svg' | relative_url }}" width="390" height="216" alt="">
     </header>
 
-    <p class="lab-intro">Led by Dr. Ke Yuan, the iSHM Lab develops non-contact methods to measure vibration and detect structural damage. We use digital twins to plan scans and laser Doppler vibrometers on robots and other moving platforms to map how structures vibrate.</p>
+    <div class="lab-intro">
+      <p>The <strong>Intelligent Structural Health Monitoring (iSHM) Lab</strong> at Mississippi State University, directed by Dr. Ke Yuan, advances the science and technology of vibration measurement, structural dynamics, and intelligent diagnostics.</p>
+
+      <p>Our research explores how emerging sensing technologies, robotics, and artificial intelligence can transform the way we measure, understand, and assess the health of structures and mechanical systems. We develop advanced non-contact vibration measurement techniques and combine them with physics-based modeling, signal processing, and machine learning to reveal complex dynamic behaviors, detect structural damage, and diagnose machinery faults.</p>
+
+      <p>Our long-term vision is to enable <strong>autonomous measurement and intelligent health assessment of engineering systems</strong>.</p>
+    </div>
 
     <div class="lab-links">
       <a href="{{ '/people/' | relative_url }}">Meet the team <span aria-hidden="true">→</span></a>
