@@ -4,9 +4,10 @@ title: "News"
 permalink: /news/
 author_profile: true
 description: "Research updates, publications, awards, and student milestones from the iSHM Lab at Mississippi State University."
-# Replace [] with a list. Each entry needs date (YYYY-MM-DD), title and text.
-# Include a url when the announcement has a related page.
-announcements: []
+# Quote dates as "YYYY-MM" or "YYYY-MM-DD". The text and url fields are optional.
+announcements:
+  - date: "2025-08"
+    title: "iSHM Lab established at Mississippi State University!"
 ---
 
 <div id="main" class="lab-home">
@@ -23,16 +24,20 @@ announcements: []
       {% assign news = page.announcements | sort: 'date' | reverse %}
       <div class="lab-research">
         {% for item in news %}
-          {% assign year = item.date | date: "%Y" %}
+          {% assign year = item.date | slice: 0, 4 %}
           {% if year != previous_year %}
             <h2>{{ year }}</h2>
             {% assign previous_year = year %}
           {% endif %}
           <article>
-            <time datetime="{{ item.date | date: '%Y-%m-%d' }}">{{ item.date | date: "%B %-d, %Y" }}</time>
+            {% if item.date.size == 7 %}
+              <time datetime="{{ item.date }}">{{ item.date | append: "-01" | date: "%B %Y" }}</time>
+            {% else %}
+              <time datetime="{{ item.date }}">{{ item.date | date: "%B %-d, %Y" }}</time>
+            {% endif %}
             <div>
               <h3>{% if item.url %}<a href="{{ item.url | relative_url | escape }}">{{ item.title | escape }}</a>{% else %}{{ item.title | escape }}{% endif %}</h3>
-              <p>{{ item.text | escape }}</p>
+              {% if item.text %}<p>{{ item.text | escape }}</p>{% endif %}
             </div>
           </article>
         {% endfor %}
