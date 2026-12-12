@@ -37,9 +37,10 @@ author_profile: true
 <div style="display: flex; align-items: flex-start; gap: 20px; flex-wrap: wrap; margin-bottom: 30px;">
 
   <div style="flex: 0 0 150px;">
-    <img src="/images/PhD_student_Amir_Hossein_Ebrahim_Pour.JPG"
-         alt="	Amir Hossein Ebrahim Pour"
-         style="width: 150px; height: auto;">
+    <!-- Temporary MSU logo until Amir Hossein Ebrahim Pour's portrait is available. -->
+    <img src="{{ '/images/msstate-maroon.svg' | relative_url }}"
+         alt="Mississippi State University logo"
+         style="width: 150px; height: 150px; box-sizing: border-box; background: #fff; border: 1px solid #e0e3e5; padding: 12px; object-fit: contain;">
   </div>
 
   <div style="flex: 1; min-width: 280px;">
@@ -92,9 +93,10 @@ author_profile: true
 <div style="display: flex; align-items: flex-start; gap: 20px; flex-wrap: wrap; margin-bottom: 30px;">
 
   <div style="flex: 0 0 150px;">
-    <img src="/images/PhD_student_Joao_Camacho.JPG"
-         alt="Joao Camacho"
-         style="width: 150px; height: auto;">
+    <!-- Temporary MSU logo until Joao Camacho's portrait is available. -->
+    <img src="{{ '/images/msstate-maroon.svg' | relative_url }}"
+         alt="Mississippi State University logo"
+         style="width: 150px; height: 150px; box-sizing: border-box; background: #fff; border: 1px solid #e0e3e5; padding: 12px; object-fit: contain;">
   </div>
 
   <div style="flex: 1; min-width: 280px;">
