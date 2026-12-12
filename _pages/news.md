@@ -8,6 +8,18 @@ description: "Research updates, publications, awards, and student milestones fro
 announcements:
   - date: "2026-10"
     title: "Dr. Ke Yuan invited to serve on a USDA review panel"
+  - date: "2026-08"
+    title: "Welcome to the iSHM Lab, Md. Sazedur Rahman!"
+    text: "Sazedur joins us as a Ph.D. student in mechanical engineering."
+    url: /people/
+  - date: "2025-10"
+    title: "New paper on robotic laser vibrometry published online in Optics & Laser Technology"
+    text: "K. Yuan and W. Zhu, “Vibration measurement and modal identification of a beam using a novel robotic continuously scanning laser Doppler vibrometer system.”"
+    url: /publication/2025-12-01-robotic-csldv
+  - date: "2025-10"
+    title: "Welcome to the iSHM Lab, Amir Hossein Ebrahim Pour!"
+    text: "Amir joins us as a Ph.D. student in mechanical engineering."
+    url: /people/
   - date: "2025-08"
     title: "iSHM Lab established as part of IDEELab at Mississippi State University!"
   - date: "2025-08"

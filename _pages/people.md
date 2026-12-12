@@ -49,7 +49,7 @@ author_profile: true
 <p>
   Ph.D. Student in Mechanical Engineering<br>
   Mississippi State University<br>
-  Joined the iSHM Lab: Spring 2026
+  Joined the iSHM Lab: October 2025
 </p>
 
 <p>
@@ -76,7 +76,7 @@ author_profile: true
 <p>
   Ph.D. Student in Mechanical Engineering<br>
   Mississippi State University<br>
-  Joined the iSHM Lab: Fall 2026
+  Joined the iSHM Lab: August 2026
 </p>
 
 <p>
