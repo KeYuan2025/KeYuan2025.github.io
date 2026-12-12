@@ -7,6 +7,10 @@ description: "Research updates, publications, awards, and student milestones fro
 # For papers, use the first online publication date (YYYY-MM-DD), journal, title and url.
 # Other entries may use YYYY-MM, with optional text and url.
 announcements:
+  - date: "2026-10-17"
+    title: "A Bi-stable icosahedral tensegrity structure with curved bar members"
+    journal: "Thin-Walled Structures"
+    url: /publication/2026-10-17-bistable-icosahedral-tensegrity
   - date: "2026-10"
     title: "Dr. Ke Yuan invited to serve on a USDA review panel"
   - date: "2026-08"
@@ -33,14 +37,6 @@ announcements:
     title: "iSHM Lab established as part of IDEELab at Mississippi State University!"
   - date: "2025-08"
     title: "Dr. Ke Yuan joins Mississippi State University as an assistant professor of mechanical engineering"
-  - date: "2025-05-19"
-    title: "A novel misalignment angle correction method for vibration measurement of a rotating structure using an image-based tracking continuously scanning laser Doppler vibrometer"
-    journal: "Optics & Laser Technology"
-    url: /publication/2025-05-19-tracking-csldv
-  - date: "2024-07-22"
-    title: "Finite element modeling and modal testing of a wind turbine lattice tower component with interference pin connections"
-    journal: "Journal of Vibration and Control"
-    url: /publication/2024-07-22-interference-pin
 ---
 
 <div id="main" class="lab-home">
