@@ -29,6 +29,10 @@ announcements:
     title: "Welcome to the iSHM Lab, Joao Camacho!"
     text: "Joao joins us as an undergraduate researcher in mechanical engineering."
     url: /people/
+  - date: "2026-01"
+    title: "Best Paper Award (Third Place) at SEM’s IMAC-XLIV"
+    text: "The Computer Vision and Laser Vibrometry Division honored our paper “Vibration Measurement of a Rotating Structure Using an Image-Based Tracking Continuously Scanning Laser Doppler Vibrometer with a Misalignment Angle.” Congratulations to all the authors!"
+    url: "https://doi.org/10.13052/rp-9788743814177A08"
   - date: "2025-10-16"
     title: "Vibration measurement and modal identification of a beam using a novel robotic continuously scanning laser Doppler vibrometer system"
     journal: "Optics & Laser Technology"
