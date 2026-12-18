@@ -57,8 +57,8 @@ author_profile: true
         <a href="https://www.msstate.edu/" title="Mississippi State University">
           <img src="{{ '/images/sponsors/msu.svg' | relative_url }}" width="266" height="132" alt="Mississippi State University">
         </a>
-        <a href="https://www.ored.msstate.edu/" title="Office of Research and Economic Development">
-          <img src="{{ '/images/sponsors/ored.svg' | relative_url }}" width="800" height="800" alt="MSU Office of Research and Economic Development">
+        <a class="sponsor-ored" href="https://www.ored.msstate.edu/" title="Office of Research and Economic Development">
+          <img src="{{ '/images/sponsors/ored.webp' | relative_url }}" width="722" height="422" alt="MSU Office of Research and Economic Development">
         </a>
         <a href="https://www.bagley.msstate.edu/" title="James Worth Bagley College of Engineering">
           <img src="{{ '/images/sponsors/bagley.svg' | relative_url }}" width="800" height="800" alt="MSU James Worth Bagley College of Engineering">
