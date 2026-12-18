@@ -25,6 +25,9 @@ announcements:
     title: "Characterizing the thermal behavior of large deployable mesh reflectors under spatially nonuniform radiation"
     journal: "International Journal of Aerospace Engineering"
     url: /publication/2026-08-17-deployable-reflectors
+  - date: "2026-08"
+    title: "Dr. Ke Yuan elected as a member of ASME’s Technical Committee on Multibody Systems and Nonlinear Dynamics (TC-MSND)"
+    url: "https://tc-msnd.org/"
   - date: "2026-04"
     title: "Welcome to the iSHM Lab, Joao Camacho!"
     text: "Joao joins us as an undergraduate researcher in mechanical engineering."
