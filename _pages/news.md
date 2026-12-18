@@ -11,6 +11,8 @@ announcements:
     title: "Dr. Ke Yuan invited to serve as an Associate Technical Editor of Experimental Techniques"
     text: "The journal is an interdisciplinary publication of the Society for Experimental Mechanics."
     url: "https://link.springer.com/journal/40799"
+  - date: "2026-12"
+    title: "Dr. Ke Yuan invited to serve on an NSF review panel"
   - date: "2026-10-17"
     title: "A Bi-stable icosahedral tensegrity structure with curved bar members"
     journal: "Thin-Walled Structures"
