@@ -22,7 +22,8 @@ author_profile: true
 
 <h2>Courses</h2>
 <ul>
-  {% for course in site.teaching reversed %}
-    <li><a href="{{ course.url | relative_url }}">{{ course.title | escape }}</a> ({{ course.semester }} {{ course.date | date: "%Y" }})</li>
+  {% assign courses = site.teaching | sort: "date" | reverse | group_by: "title" %}
+  {% for course in courses %}
+    <li>{{ course.name | escape }} ({% for offering in course.items %}<a href="{{ offering.url | relative_url }}">{{ offering.semester }} {{ offering.date | date: "%Y" }}</a>{% unless forloop.last %}, {% endunless %}{% endfor %})</li>
   {% endfor %}
 </ul>

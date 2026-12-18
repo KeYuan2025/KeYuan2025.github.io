@@ -7,6 +7,8 @@ author_profile: true
 
 {% include base_path %}
 
-{% for post in site.teaching reversed %}
-  {% include archive-single.html %}
+{% assign courses = site.teaching | sort: "date" | reverse | group_by: "title" %}
+{% for course in courses %}
+  {% assign post = course.items | first %}
+  {% include archive-single.html offerings=course.items %}
 {% endfor %}
