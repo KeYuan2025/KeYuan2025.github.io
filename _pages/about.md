@@ -50,5 +50,26 @@ author_profile: true
         <p>We located damage in a randomly excited beam by analyzing the curvature of its mode shapes. The method requires no prior measurements of the undamaged beam.</p>
       </article>
     </section>
+
+    <section class="lab-sponsors" aria-labelledby="sponsors-heading">
+      <h2 id="sponsors-heading">Sponsors</h2>
+      <div class="sponsor-logos">
+        <a href="https://www.msstate.edu/" title="Mississippi State University">
+          <img src="{{ '/images/sponsors/msu.svg' | relative_url }}" width="266" height="132" alt="Mississippi State University">
+        </a>
+        <a href="https://www.ored.msstate.edu/" title="Office of Research and Economic Development">
+          <img src="{{ '/images/sponsors/ored.svg' | relative_url }}" width="800" height="800" alt="MSU Office of Research and Economic Development">
+        </a>
+        <a href="https://www.bagley.msstate.edu/" title="James Worth Bagley College of Engineering">
+          <img src="{{ '/images/sponsors/bagley.svg' | relative_url }}" width="800" height="800" alt="MSU James Worth Bagley College of Engineering">
+        </a>
+        <a href="https://www.me.msstate.edu/" title="Michael W. Hall School of Mechanical Engineering">
+          <img src="{{ '/images/sponsors/mechanical-engineering.svg' | relative_url }}" width="800" height="800" alt="MSU Michael W. Hall School of Mechanical Engineering">
+        </a>
+        <a href="https://www.milwaukeetool.com/" title="Milwaukee Tool">
+          <img src="{{ '/images/sponsors/milwaukee-tool.svg' | relative_url }}" width="210" height="100" alt="Milwaukee Tool">
+        </a>
+      </div>
+    </section>
   </main>
 </div>
