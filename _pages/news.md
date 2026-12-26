@@ -19,6 +19,9 @@ announcements:
     url: /publication/2026-10-17-bistable-icosahedral-tensegrity
   - date: "2026-10"
     title: "Dr. Ke Yuan invited to serve on a USDA review panel"
+  - date: "2026-10"
+    title: "Quantitative Assessment of Impact Wrench Performance Under Realistic Bolted-Joint Loading"
+    text: "Amir Hossein Ebrahim Pour gave an oral presentation at Mississippi State University’s Graduate Student Research Symposium."
   - date: "2026-08"
     title: "Welcome to the iSHM Lab, Md. Sazedur Rahman!"
     text: "Sazedur joins us as a Ph.D. student in mechanical engineering."
