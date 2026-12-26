@@ -17,6 +17,10 @@ announcements:
     title: "A Bi-stable icosahedral tensegrity structure with curved bar members"
     journal: "Thin-Walled Structures"
     url: /publication/2026-10-17-bistable-icosahedral-tensegrity
+  - date: "2026-10-01"
+    title: "Robotic Continuously Scanning Laser Vibrometer System for Vibration Measurement and Modal Identification of a Structure"
+    patent_number: "US 2026/0298882 A1"
+    url: /publication/2026-10-01-robotic-laser-vibrometer
   - date: "2026-10"
     title: "Dr. Ke Yuan invited to serve on a USDA review panel"
   - date: "2026-10"
@@ -79,6 +83,9 @@ announcements:
             {% if item.journal %}
               <time datetime="{{ item.date | slice: 0, 7 }}">{{ item.date | date: "%B %Y" }}</time>
               <p>The paper “<a href="{{ item.url | relative_url | escape }}">{{ item.title | escape }}</a>” was published in <em>{{ item.journal | escape }}</em> on <time datetime="{{ item.date }}">{{ item.date | date: "%B %-d, %Y" }}</time>. <strong>Congratulations!</strong></p>
+            {% elsif item.patent_number %}
+              <time datetime="{{ item.date | slice: 0, 7 }}">{{ item.date | date: "%B %Y" }}</time>
+              <p>Our U.S. patent application “<a href="{{ item.url | relative_url | escape }}">{{ item.title | escape }}</a>” ({{ item.patent_number | escape }}) was published on <time datetime="{{ item.date }}">{{ item.date | date: "%B %-d, %Y" }}</time>. <strong>Congratulations!</strong></p>
             {% else %}
               {% if item.date.size == 7 %}
                 <time datetime="{{ item.date }}">{{ item.date | append: "-01" | date: "%B %Y" }}</time>

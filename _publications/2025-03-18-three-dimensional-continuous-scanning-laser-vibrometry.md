@@ -7,6 +7,7 @@ excerpt: "U.S. Patent No. 12,253,496 B2, issued March 18, 2025"
 date: 2025-03-18
 venue: "U.S. Patent and Trademark Office"
 paperurl: "https://patents.google.com/patent/US12253496B2/en"
+document_label: "View patent"
 citation: 'Zhu, W. and <strong>Yuan, K.</strong>, "Three-dimensional continuous scanning laser vibrometry for 3D or in-plane vibration measurements," U.S. Patent No. 12,253,496 B2, granted March 18, 2025.'
 ---
 
