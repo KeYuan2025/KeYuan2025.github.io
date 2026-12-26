@@ -23,9 +23,9 @@ announcements:
     presentation_intro: "Amir gave an oral presentation at Mississippi State University’s Graduate Student Research Symposium. His talk was titled"
     title: "Quantitative Assessment of Impact Wrench Performance Under Realistic Bolted-Joint Loading"
   - date: "2026-08"
-    title: "Welcome to the iSHM Lab, Md. Sazedur Rahman!"
-    text: "Sazedur joins us as a Ph.D. student in mechanical engineering."
-    url: /people/
+    student: "Sazedur"
+    full_name: "Md. Sazedur Rahman"
+    role: "a Ph.D. student"
   - date: "2026-08-17"
     title: "Characterizing the thermal behavior of large deployable mesh reflectors under spatially nonuniform radiation"
     journal: "International Journal of Aerospace Engineering"
@@ -35,9 +35,9 @@ announcements:
     acronym: "TC-MSND"
     url: "https://tc-msnd.org/"
   - date: "2026-04"
-    title: "Welcome to the iSHM Lab, Joao Camacho!"
-    text: "Joao joins us as an undergraduate researcher in mechanical engineering."
-    url: /people/
+    student: "Joao"
+    full_name: "Joao Camacho"
+    role: "an undergraduate researcher"
   - date: "2026-01"
     title: "Best Paper Award (Third Place) at SEM’s IMAC-XLIV"
     text: "The Computer Vision and Laser Vibrometry Division honored our paper “Vibration Measurement of a Rotating Structure Using an Image-Based Tracking Continuously Scanning Laser Doppler Vibrometer with a Misalignment Angle.” Congratulations to all the authors!"
@@ -47,9 +47,9 @@ announcements:
     journal: "Optics & Laser Technology"
     url: /publication/2025-12-01-robotic-csldv
   - date: "2025-10"
-    title: "Welcome to the iSHM Lab, Amir Hossein Ebrahim Pour!"
-    text: "Amir joins us as a Ph.D. student in mechanical engineering."
-    url: /people/
+    student: "Amir"
+    full_name: "Amir Hossein Ebrahim Pour"
+    role: "a Ph.D. student"
   - date: "2025-08"
     title: "iSHM Lab established as part of IDEELab at Mississippi State University!"
   - date: "2025-08"
@@ -87,6 +87,8 @@ announcements:
               {% endif %}
               {% if item.presentation_intro %}
                 <p>{{ item.presentation_intro | escape }} “<strong>{{ item.title | escape }}</strong>.”</p>
+              {% elsif item.student %}
+                <p><a href="{{ '/people/' | relative_url }}" title="{{ item.full_name | escape }}">{{ item.student | escape }}</a> joins the lab as {{ item.role | escape }}, welcome!</p>
               {% else %}
                 <div>
                   {% if item.acronym and item.url %}
