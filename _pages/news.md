@@ -20,8 +20,8 @@ announcements:
   - date: "2026-10"
     title: "Dr. Ke Yuan invited to serve on a USDA review panel"
   - date: "2026-10"
+    presentation_intro: "Amir gave an oral presentation at Mississippi State University’s Graduate Student Research Symposium. His talk was titled"
     title: "Quantitative Assessment of Impact Wrench Performance Under Realistic Bolted-Joint Loading"
-    text: "Amir Hossein Ebrahim Pour gave an oral presentation at Mississippi State University’s Graduate Student Research Symposium."
   - date: "2026-08"
     title: "Welcome to the iSHM Lab, Md. Sazedur Rahman!"
     text: "Sazedur joins us as a Ph.D. student in mechanical engineering."
@@ -84,10 +84,14 @@ announcements:
               {% else %}
                 <time datetime="{{ item.date }}">{{ item.date | date: "%B %-d, %Y" }}</time>
               {% endif %}
-              <div>
-                <h3>{% if item.url %}<a href="{{ item.url | relative_url | escape }}">{{ item.title | escape }}</a>{% else %}{{ item.title | escape }}{% endif %}</h3>
-                {% if item.text %}<p>{{ item.text | escape }}</p>{% endif %}
-              </div>
+              {% if item.presentation_intro %}
+                <p>{{ item.presentation_intro | escape }} “<strong>{{ item.title | escape }}</strong>.”</p>
+              {% else %}
+                <div>
+                  <h3>{% if item.url %}<a href="{{ item.url | relative_url | escape }}">{{ item.title | escape }}</a>{% else %}{{ item.title | escape }}{% endif %}</h3>
+                  {% if item.text %}<p>{{ item.text | escape }}</p>{% endif %}
+                </div>
+              {% endif %}
             {% endif %}
           </article>
         {% endfor %}
