@@ -40,6 +40,8 @@ announcements:
     title: "Dr. Ke Yuan elected as a member of ASME’s Technical Committee on Multibody Systems and Nonlinear Dynamics"
     acronym: "TC-MSND"
     url: "https://tc-msnd.org/"
+  - date: "2026-06"
+    title: "The iSHM Lab receives internal funding from Mississippi State University’s Office of Research and Economic Development through its Undergraduate Research Program"
   - date: "2026-04"
     student: "Joao"
     full_name: "Joao Camacho"
