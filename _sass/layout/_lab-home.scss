@@ -117,9 +117,12 @@
     }
 
     article + article { border-top: 1px solid var(--lab-rule); }
-    h3 { margin: 0; line-height: 1.4; text-wrap: balance; }
+    h3 { margin: 0; line-height: 1.4; }
     p { margin: 0; font-size: 0.93rem; line-height: 1.55; }
   }
+
+  // Balance the short research headings only. News headlines wrap normally.
+  section.lab-research h3 { text-wrap: balance; }
 
   .sponsor-logos {
     display: grid;
