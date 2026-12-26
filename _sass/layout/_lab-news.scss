@@ -1,0 +1,121 @@
+// News has its own filters and list, independent of homepage highlights.
+.lab-home .lab-news {
+  --news-date: #62696e;
+  --news-rule: #dfe1e2;
+  --news-selected: #5d1727;
+  --news-hover: #faf2f4;
+
+  h1 {
+    font-size: 1.4rem;
+    margin: 0;
+    padding-bottom: 0.5rem;
+    border-bottom: 1px solid var(--news-rule);
+    color: var(--news-selected);
+  }
+
+  .news-filters[hidden], .news-entry[hidden] { display: none; }
+
+  .news-filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.45rem;
+    padding: 0.7rem 0 0.85rem;
+    border-bottom: 1px solid var(--news-rule);
+  }
+
+  .news-filters button {
+    appearance: none;
+    cursor: pointer;
+    padding: 0.4rem 0.7rem;
+    border: 1px solid var(--news-rule);
+    border-radius: 2rem;
+    background: transparent;
+    color: inherit;
+    font: inherit;
+    font-size: 0.8rem;
+    font-weight: 500;
+    line-height: 1.3;
+
+    &:hover { background: var(--news-hover); border-color: var(--lab-accent); }
+    &[aria-pressed="true"] {
+      background: var(--news-selected);
+      border-color: var(--news-selected);
+      color: var(--global-bg-color);
+      font-weight: 700;
+    }
+    &:focus-visible { outline: 2px solid var(--lab-link); outline-offset: 2px; }
+  }
+
+  .news-entry {
+    display: grid;
+    grid-template-columns: 5.85em minmax(0, 1fr);
+    align-items: baseline;
+    padding: 0.64em 0;
+    border-bottom: 1px dashed var(--news-rule);
+    font-size: 0.92rem;
+    line-height: 1.55;
+
+    p { margin: 0; font-size: inherit; overflow-wrap: anywhere; }
+    a {
+      color: var(--lab-accent);
+      text-underline-offset: 0.15em;
+      &:hover { color: var(--lab-link); }
+    }
+  }
+
+  .news-date {
+    color: var(--news-date);
+    white-space: nowrap;
+    font-size: 0.95em;
+    font-weight: 500;
+  }
+
+  .news-badge {
+    display: inline-block;
+    margin-right: 0.2em;
+    border-radius: 0.22em;
+    padding: 0.13em 0.46em;
+    font-weight: 700;
+    font-size: 0.76em;
+    line-height: 1.2;
+    vertical-align: 0.08em;
+    color: #5d2031;
+    background: #f9eaee;
+  }
+
+  [data-category="paper"] .news-badge   { color: #175b3b; background: #ddf3e6; }
+  [data-category="patent"] .news-badge  { color: #354879; background: #e7eafc; }
+  [data-category="funding"] .news-badge { color: #194e7c; background: #e1effc; }
+  [data-category="award"] .news-badge   { color: #795000; background: #fbeec7; }
+  [data-category="talk"] .news-badge    { color: #105c57; background: #d8f3ef; }
+  [data-category="service"] .news-badge { color: #683878; background: #f1e6f7; }
+
+  @media (max-width: 40em) {
+    .news-filters {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 0.4rem;
+    }
+    .news-filters button { padding: 0.55rem 0.1rem; min-height: 2.5rem; }
+    .news-entry { font-size: 0.96rem; }
+  }
+
+  @media (max-width: 33em) {
+    .news-entry { display: block; padding: 0.8rem 0; }
+    .news-date { display: inline; margin-right: 0.4rem; font-size: 0.89em; }
+    .news-entry p { display: inline; }
+    .news-text { display: block; margin-top: 0.18rem; }
+  }
+
+  @media print {
+    .news-filters { display: none; }
+    .news-entry { break-inside: avoid; }
+  }
+}
+
+html[data-theme="dark"] .lab-home .lab-news {
+  --news-date: #e0e3e6;
+  --news-rule: #75797c;
+  --news-selected: #ffcada;
+  --news-hover: #5c454b;
+}
