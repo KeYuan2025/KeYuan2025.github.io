@@ -31,7 +31,8 @@ announcements:
     journal: "International Journal of Aerospace Engineering"
     url: /publication/2026-08-17-deployable-reflectors
   - date: "2026-08"
-    title: "Dr. Ke Yuan elected as a member of ASME’s Technical Committee on Multibody Systems and Nonlinear Dynamics (TC-MSND)"
+    title: "Dr. Ke Yuan elected as a member of ASME’s Technical Committee on Multibody Systems and Nonlinear Dynamics"
+    acronym: "TC-MSND"
     url: "https://tc-msnd.org/"
   - date: "2026-04"
     title: "Welcome to the iSHM Lab, Joao Camacho!"
@@ -88,7 +89,11 @@ announcements:
                 <p>{{ item.presentation_intro | escape }} “<strong>{{ item.title | escape }}</strong>.”</p>
               {% else %}
                 <div>
-                  <h3>{% if item.url %}<a href="{{ item.url | relative_url | escape }}">{{ item.title | escape }}</a>{% else %}{{ item.title | escape }}{% endif %}</h3>
+                  {% if item.acronym and item.url %}
+                    <h3>{{ item.title | escape }} <span class="text-nowrap">(<a href="{{ item.url | relative_url | escape }}">{{ item.acronym | escape }}</a>)</span></h3>
+                  {% else %}
+                    <h3>{% if item.url %}<a href="{{ item.url | relative_url | escape }}">{{ item.title | escape }}</a>{% else %}{{ item.title | escape }}{% endif %}</h3>
+                  {% endif %}
                   {% if item.text %}<p>{{ item.text | escape }}</p>{% endif %}
                 </div>
               {% endif %}
