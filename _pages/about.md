@@ -66,8 +66,11 @@ author_profile: true
         <a href="https://www.me.msstate.edu/" title="Michael W. Hall School of Mechanical Engineering">
           <img src="{{ '/images/sponsors/mechanical-engineering.svg' | relative_url }}" width="800" height="800" alt="MSU Michael W. Hall School of Mechanical Engineering">
         </a>
-        <a href="https://www.milwaukeetool.com/" title="Milwaukee Tool">
+        <a class="sponsor-industry" href="https://www.milwaukeetool.com/" title="Milwaukee Tool">
           <img src="{{ '/images/sponsors/milwaukee-tool.svg' | relative_url }}" width="210" height="100" alt="Milwaukee Tool">
+        </a>
+        <a class="sponsor-industry" href="https://www.siemens.com/en-us/" title="Siemens">
+          <img src="{{ '/images/sponsors/siemens.svg' | relative_url }}" width="1000" height="159" alt="Siemens">
         </a>
       </div>
     </section>
